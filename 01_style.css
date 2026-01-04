@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body{
+    background-color: black;
+}
+.card{
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    color: #fff;
+    margin: 20px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+}
+
+.search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#cityInput{
+    border: 0;
+    outline: 0;
+    background-color: #ebfffc;
+    color: #555;
+    padding : 10px 20px;
+    height: 50px;
+    border-radius: 30px;
+    font-size: 18px;
+}
+
+#searchBtn{
+    border: 0;
+    outline: 0;
+    background-color: #ebfffc;
+    border-radius: 30px;
+    width: 100px;
+    height: 60px;
+    cursor: pointer;
+    font-size: 20px;
+
+}
+.weatherIcons{
+    width: 170px;
+    margin-top: 30px;
+}
+
+.temp{
+    font-size: 80px;
+    font-weight: 500;
+}
+
+.cityName{
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 50px;
+}
+
+.cols{
+    display: flex;
+    align-items: center;    
+    text-align: left;
+}
+
+.cols img{
+    width: 40px;
+    margin-right: 20px;
+}
+
+.details span{
+    font-size: 28px;
+    margin-top: -6px;
+    
+}
